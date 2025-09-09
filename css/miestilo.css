@@ -1,0 +1,93 @@
+#topbar{
+    background-color: #106eea;
+    padding-bottom: 10px;
+    padding-top: 10px;
+
+}#topbar a{
+    color: white;
+    text-decoration: none;
+}
+.margen-izquierdo{
+    margin-left: 10px;
+}
+#topbar i{
+    color: white;
+    padding-left: 10px;
+}
+.social-link i{
+color: white;
+margin-left: 10px;
+}
+.texto-mediano{
+    font-size: 25px;
+}
+#menu{
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+#menu a{
+    color: black;
+    text-decoration: none;
+}
+.negrita{
+    font-weight: bold;
+}
+.azulito{
+    color: #106eea;
+}
+#hero{
+    background-image: url("../img/hero-bg.jpg");
+    background-size: cover;
+    position: center;
+    /* padding-top: 300px;
+    padding-bottom: 300px; */
+    height: 700px;
+}
+.sombra{
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+#info-extra{
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.columna-caja{
+    padding-top: 60px;
+    padding-bottom: 60px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.icono-grande{
+    font-size: 50px;
+}
+.margen-externo-columna{
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+#about{
+    padding-top:100px ;
+    padding-bottom: 100px;
+    background-color: #f5f9ff;
+
+}
+
+.botoncito{
+    color: #106eea;
+    padding: 10px 20px;
+    background-color: #afcef8;
+    border-radius: 10px;
+
+}
+
+footer{
+    padding: 100px;
+}
+.hero2{
+    padding: 50px;
+    color: white;
+    background-color:#106eea ;
+    text-align: center;
+}
+.margen-adentro-arriba-abajo{
+    padding: 60px;
+}
